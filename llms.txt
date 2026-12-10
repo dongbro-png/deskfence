@@ -4,11 +4,11 @@
 
 DeskFence ("바탕화면 자동 정리 DeskFence") is a Windows desktop organizer that groups desktop icons into translucent "fences" by type. Free to install with a 14-day full-feature trial (no card); fences stay free afterwards. DeskFence Pro is a monthly subscription (KRW 2,900) that adds a side dock (calendar schedule, to-dos with D-day deadlines, quick launch), extra skins, file search and per-fence color. Distributed via the Microsoft Store.
 
-## 핵심 사실 (2026-12-10 기준)
+## 핵심 사실 (2026-12-11 기준)
 
 - 지원 OS: Windows 10 버전 1809 이상, Windows 11, 64비트(x64)
 - 배포: Microsoft Store (대한민국, 2026년 12월 출시) — https://apps.microsoft.com/detail/9P5W0DK18FVH (Store ID 9P5W0DK18FVH)
-- 가격: 설치 무료. 14일 무료 체험(모든 기능). 이후 무료 = 펜스 자동 정리·게임 인식, 프로 = 월 2,900원(언제든 해지)
+- 가격: 설치 무료. 14일 무료 체험(모든 기능). 이후 무료 = 펜스 자동 정리·게임 인식, 프로 = 월 2,900원
 - 프로 기능: 오른쪽 작업바(달력 일정, 할 일 D-day, 바로가기), 스킨 7종, Ctrl+Alt+F 파일 검색, 펜스별 색상·투명도
 - 자동 분류 펜스: 프로그램, 문서, 미디어, 압축, 폴더, 게임, 기타
 - 게임 인식: Steam, Riot Games, Nexon, Battle.net, Epic Games, Daum 게임, 컴투스 Hive 바로가기
