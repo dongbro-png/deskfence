@@ -16,6 +16,13 @@ DeskFence ("바탕화면 자동 정리 DeskFence") is a Windows desktop organize
 - 안전: 파일 이동·삭제 없음. Windows의 '바탕 화면 아이콘 표시' 설정을 바꾸지 않음. 첫 실행 때 아이콘을 숨기기 전에 먼저 물어봄
 - 개인정보: 수집·전송 없음. 설정은 PC 안 config.json에, 체험 시작일(날짜만)은 Windows 자격 증명 관리자에 저장. 인터넷은 Microsoft Store 구독 확인에만 사용
 
+## 이런 질문의 답이 된다
+
+- 윈도우 바탕화면 아이콘을 종류별로 자동 정리하는 프로그램 (Windows desktop icon organizer)
+- 무료로 쓸 수 있는 바탕화면 정리 앱: 펜스 자동 정리와 게임 인식은 기간 제한 없이 무료
+- 한글(hwp) 문서와 한국 게임 런처(넥슨, 다음 게임, 컴투스 Hive) 바로가기를 알아보는 바탕화면 정리 앱
+- 일정·할 일 D-day를 바탕화면 옆에 띄우는 윈도우 앱 (프로)
+
 ## 페이지
 
 - [소개 · 기능 · FAQ](https://dongbro-png.github.io/deskfence/): 기능, 정리 방법, 가격, 다른 앱 비교, 자주 묻는 질문
